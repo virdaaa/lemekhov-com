@@ -82,7 +82,7 @@ a:hover{text-decoration-thickness:2px}
 .top nav{display:flex;gap:16px;flex-wrap:wrap}
 .top nav a{color:var(--ink);text-decoration:none;white-space:nowrap}
 .top nav a:hover{text-decoration:underline}
-@media (max-width:1180px){.top{font-size:14px;gap:14px}.top .mark{font-size:16px}.top nav{gap:11px}}
+@media (max-width:1180px){.top{font-size:13.5px;gap:12px;padding-inline:clamp(18px,3.2vw,40px)}.top .mark{font-size:15px}.top nav{gap:9px}}
 @media (max-width:620px){.top{flex-direction:column;align-items:flex-start;gap:8px;padding-top:14px;padding-bottom:12px}.top nav{gap:6px 14px;font-size:14px}}
 
 /* hero: the drawing itself */
@@ -177,9 +177,9 @@ h3{font-family:var(--tw);font-weight:400;font-size:clamp(19px,1.6vw,23px);margin
 .end a{color:#c9cdf2}
 .end .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
 .mail{font-family:var(--tw);font-size:clamp(22px,3vw,40px);line-height:1.2;word-break:break-all;margin:.2em 0 1em;display:inline-block}
-.end dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.5em 1.2em}
+.end dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:.5em 1.2em}
 .end dt{font-family:var(--tw);opacity:.75;white-space:nowrap}
-.end dd{margin:0}
+.end dd{margin:0;overflow-wrap:anywhere}
 .foot{margin-top:clamp(56px,8vw,96px);padding-top:20px;border-top:1px solid rgba(247,244,234,.25);font-family:var(--tw);font-size:13px;opacity:.75;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 /* inquiry form */
