@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sergei Lemekhov. Pen and ink drawings from the artist's archive</title>
-<meta name="description" content="Sergei Lemekhov (1949-2016), St. Petersburg graphic artist and cartoonist. Illustrations to Conan Doyle, Ilf and Petrov, the Strugatsky brothers and the science fiction of Severo-Zapad, and caricature, from the artist's archive.">
+<meta name="description" content="Sergei Lemekhov (1949–2016), St. Petersburg graphic artist and cartoonist. Illustrations to Conan Doyle, Ilf and Petrov, the Strugatsky brothers and the science fiction of Severo-Zapad, and caricature, from the artist's archive.">
 <meta property="og:title" content="Sergei Lemekhov">
-<meta property="og:description" content="Pen and ink drawings from the archive of the St. Petersburg graphic artist and cartoonist, 1949-2016.">
+<meta property="og:description" content="Pen and ink drawings from the archive of the St. Petersburg graphic artist and cartoonist, 1949–2016.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://lemekhov.com/img/hero-wide.jpg">
 <meta property="og:url" content="https://lemekhov.com/">
@@ -77,11 +77,13 @@ a:hover{text-decoration-thickness:2px}
 .skip:focus{left:8px}
 
 /* header */
-.top{display:flex;align-items:baseline;justify-content:space-between;gap:24px;padding:18px var(--gut);font-family:var(--tw);font-size:15px}
-.top .mark{color:var(--ink);text-decoration:none;font-size:17px}
-.top nav{display:flex;gap:18px;flex-wrap:wrap}
-.top nav a{color:var(--ink);text-decoration:none}
+.top{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:18px var(--gut);font-family:var(--tw);font-size:15px}
+.top .mark{color:var(--ink);text-decoration:none;font-size:17px;white-space:nowrap}
+.top nav{display:flex;gap:16px;flex-wrap:wrap}
+.top nav a{color:var(--ink);text-decoration:none;white-space:nowrap}
 .top nav a:hover{text-decoration:underline}
+@media (max-width:1180px){.top{font-size:14px;gap:14px}.top .mark{font-size:16px}.top nav{gap:11px}}
+@media (max-width:620px){.top{flex-direction:column;align-items:flex-start;gap:8px;padding-top:14px;padding-bottom:12px}.top nav{gap:6px 14px;font-size:14px}}
 
 /* hero: the drawing itself */
 .hero{position:relative;height:min(88vh,980px);min-height:520px;overflow:hidden;background:var(--ink)}
@@ -93,8 +95,8 @@ a:hover{text-decoration-thickness:2px}
 .hero h1{margin:0;font-weight:400;font-size:clamp(34px,6.2vw,92px);line-height:1;letter-spacing:.01em}
 .hero .slip p{margin:.7em 0 0;font-size:clamp(14px,1.3vw,19px);line-height:1.4}
 @media (prefers-reduced-motion:no-preference){
-  .hero .slip{animation:drop .9s cubic-bezier(.2,.9,.25,1.15) .25s both}
-  @keyframes drop{from{opacity:0;transform:translateY(-40px) rotate(-7deg)}to{opacity:1;transform:rotate(-2.2deg)}}
+  .hero .slip{animation:drop .75s cubic-bezier(.2,.9,.25,1.12) both}
+  @keyframes drop{from{transform:translateY(-24px) rotate(-5.2deg)}to{transform:rotate(-2.2deg)}}
 }
 
 /* text blocks */
@@ -106,11 +108,11 @@ h2{font-family:var(--tw);font-weight:400;font-size:clamp(28px,3.4vw,46px);line-h
 h3{font-family:var(--tw);font-weight:400;font-size:clamp(19px,1.6vw,23px);margin:1.6em 0 .4em}
 
 .artist{display:grid;grid-template-columns:minmax(0,62ch) minmax(0,1fr);gap:clamp(32px,6vw,110px);align-items:start}
+.artist-links{margin-top:1.5em;padding-top:.95em;border-top:1px solid rgba(27,27,25,.2);display:flex;flex-wrap:wrap;gap:6px 18px;font-family:var(--tw);font-size:14px}
 .detail{margin:0;justify-self:end;max-width:520px;width:100%}
 .detail img{width:100%}
 .detail figcaption{font-family:var(--tw);font-size:13px;margin-top:10px;color:var(--graphite)}
 @media (max-width:900px){.artist{grid-template-columns:minmax(0,1fr)}.detail{justify-self:start;max-width:420px}}
-@media (max-width:620px){.top{flex-direction:column;align-items:flex-start;gap:8px;padding-top:14px;padding-bottom:12px}.top nav{gap:6px 16px;font-size:14px}}
 
 /* rooms */
 .room-head{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
@@ -157,8 +159,9 @@ h3{font-family:var(--tw);font-weight:400;font-size:clamp(19px,1.6vw,23px);margin
 .films li:nth-child(2n) .label{transform:rotate(.5deg)}
 .films li:nth-child(2n+1) .label{transform:rotate(-.4deg)}
 .label .yt-link{display:inline-block;margin-top:.35em;font-size:13px}
-@media (max-width:980px){.films{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:480px){.films{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:980px){.films{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}}
+@media (max-width:520px){.play-badge{width:46px;height:46px}.play-badge svg{width:17px;height:17px}.films .label{font-size:12.5px;padding:10px 11px}.films .label .t{font-size:13.5px}}
+@media (max-width:339px){.films{grid-template-columns:minmax(0,1fr)}}
 
 /* archive notes */
 .notes{list-style:none;padding:0;margin:clamp(24px,3.5vw,40px) 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,48px)}
@@ -168,27 +171,60 @@ h3{font-family:var(--tw);font-weight:400;font-size:clamp(19px,1.6vw,23px);margin
 .notes p{margin:0;font-size:16px;line-height:1.55}
 @media (max-width:900px){.notes{grid-template-columns:minmax(0,1fr)}}
 
-/* end: contact on ink */
+/* end: contact & inquiry form on ink */
 .end{margin-top:clamp(72px,10vw,140px);background:var(--ink);color:var(--slip);padding:clamp(56px,8vw,112px) var(--gut) 40px}
 .end h2{color:var(--slip)}
 .end a{color:#c9cdf2}
 .end .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
-.mail{font-family:var(--tw);font-size:clamp(22px,3vw,40px);line-height:1.2;word-break:break-all;margin:.2em 0 1.2em;display:inline-block}
+.mail{font-family:var(--tw);font-size:clamp(22px,3vw,40px);line-height:1.2;word-break:break-all;margin:.2em 0 1em;display:inline-block}
 .end dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.5em 1.2em}
-.end dt{font-family:var(--tw);opacity:.75}
+.end dt{font-family:var(--tw);opacity:.75;white-space:nowrap}
 .end dd{margin:0}
 .foot{margin-top:clamp(56px,8vw,96px);padding-top:20px;border-top:1px solid rgba(247,244,234,.25);font-family:var(--tw);font-size:13px;opacity:.75;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* inquiry form */
+.inq{margin-top:1.4em;padding-top:1.4em;border-top:1px solid rgba(247,244,234,.22);display:flex;flex-direction:column;gap:12px;max-width:520px}
+.inq-note{margin:0 0 4px;font-size:16px;opacity:.88;line-height:1.48}
+.inq-field{display:flex;flex-direction:column;gap:5px;font-family:var(--tw);font-size:13px}
+.inq-field span{opacity:.78;letter-spacing:.02em}
+.inq input,.inq select,.inq textarea{font-family:var(--serif);font-size:16px;color:var(--slip);background:rgba(247,244,234,.04);border:1px solid rgba(247,244,234,.35);border-radius:0;padding:10px 12px;width:100%}
+.inq select option{background:var(--ink);color:var(--slip)}
+.inq textarea{resize:vertical;min-height:82px;line-height:1.45}
+.inq input::placeholder,.inq textarea::placeholder{color:rgba(247,244,234,.45)}
+.inq input:focus-visible,.inq select:focus-visible,.inq textarea:focus-visible{outline:2px solid #c9cdf2;outline-offset:2px}
+.inq-sheet{display:flex;align-items:center;justify-content:space-between;gap:10px;background:rgba(247,244,234,.1);border:1px solid rgba(247,244,234,.35);padding:8px 12px;font-family:var(--tw);font-size:13px}
+.inq-sheet[hidden]{display:none}
+.inq-sheet button{background:none;border:0;color:var(--slip);font:inherit;font-size:16px;line-height:1;padding:2px 6px;cursor:pointer;opacity:.8}
+.inq-sheet button:hover{opacity:1}
+.inq-submit{align-self:flex-start;background:var(--slip);color:var(--ink);border:1px solid var(--slip);border-radius:0;font-family:var(--tw);font-size:15px;padding:11px 22px;cursor:pointer;transition:background .15s,color .15s}
+.inq-submit:hover{background:transparent;color:var(--slip)}
+.inq-submit:disabled{opacity:.6;cursor:wait}
+.inq-status{margin:2px 0 0;font-family:var(--tw);font-size:14px;line-height:1.45;min-height:1.4em}
+.inq-status.err{color:#f5b7b1}
+
 @media (max-width:760px){.end .grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.end dl{font-size:14px;gap:.45em .9em}.end dd{overflow-wrap:anywhere}}
+
+/* floating quick-jump pill */
+.float-nav{position:fixed;right:16px;bottom:16px;z-index:4;display:flex;gap:12px;align-items:center;background:var(--slip);color:var(--ink);border:1px solid rgba(27,27,25,.28);box-shadow:0 6px 20px rgba(0,0,0,.22);font-family:var(--tw);font-size:13px;padding:8px 14px;max-width:calc(100vw - 32px);opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .2s ease,transform .2s ease}
+.float-nav.visible{opacity:1;pointer-events:auto;transform:translateY(0)}
+.float-nav a{color:var(--ink);text-decoration:none}
+.float-nav a.cta{color:var(--stamp)}
+.float-nav a:hover{text-decoration:underline}
 
 /* viewer */
 dialog.viewer{width:100vw;height:100vh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#141413;color:var(--slip)}
 dialog.viewer::backdrop{background:#141413}
-.v-wrap{position:relative;height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,300px);gap:0}
+.v-wrap{position:relative;height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,310px);gap:0}
 .v-stage{position:relative;display:flex;align-items:center;justify-content:center;padding:28px;overflow:hidden}
-.v-stage img{max-height:calc(100vh - 56px);max-width:100%;width:auto;height:auto;object-fit:contain;cursor:crosshair}
-.v-side{padding:28px 28px 28px 0;display:flex;flex-direction:column;gap:18px;font-family:var(--tw);font-size:15px;line-height:1.45}
+.v-stage img{max-height:calc(100vh - 56px);max-width:100%;width:auto;height:auto;object-fit:contain;cursor:crosshair;transition:opacity .15s ease}
+.v-stage.zoomed{overflow:auto;align-items:flex-start;justify-content:flex-start;-webkit-overflow-scrolling:touch}
+.v-stage.zoomed img{width:220%;max-width:none;max-height:none;cursor:zoom-out}
+.v-side{padding:28px 28px 28px 0;display:flex;flex-direction:column;gap:14px;font-family:var(--tw);font-size:15px;line-height:1.45}
 .v-side .label{background:var(--slip);color:var(--ink)}
-.v-side .hint{opacity:.7;font-size:13px}
+.v-inquire{background:transparent;color:var(--slip);border:1px solid rgba(247,244,234,.55);padding:9px 12px;font:inherit;font-size:14px;text-align:left;cursor:pointer;transition:border-color .15s,background .15s,color .15s}
+.v-inquire:hover{border-color:var(--slip);background:rgba(247,244,234,.1)}
+.v-side .hint{opacity:.7;font-size:13px;margin:0}
 .v-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
 .v-btns button{font:inherit;background:transparent;color:var(--slip);border:1px solid rgba(247,244,234,.45);padding:9px 14px;cursor:pointer}
 .v-btns button:hover{border-color:var(--slip)}
@@ -196,8 +232,8 @@ dialog.viewer::backdrop{background:#141413}
 @media (max-width:820px){
   .v-wrap{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
   .v-stage{padding:12px}
-  .v-stage img{max-height:calc(100vh - 230px)}
-  .v-side{padding:0 16px 16px}
+  .v-stage img{max-height:calc(100vh - 265px)}
+  .v-side{padding:0 16px 16px;gap:10px}
   .v-side .hint{display:none}
 }
 </style>
@@ -225,7 +261,7 @@ dialog.viewer::backdrop{background:#141413}
   </picture>
   <div class="slip">
     <h1>Sergei Lemekhov</h1>
-    <p>1949-2016. St. Petersburg.<br>Pen and ink drawings from the artist's archive.</p>
+    <p>1949–2016. St. Petersburg.<br>Pen and ink drawings from the artist's archive.</p>
   </div>
 </div>
 
@@ -237,6 +273,12 @@ dialog.viewer::backdrop{background:#141413}
   <p>He was born in Leningrad on 29 March 1949, into an artist's family. He moved freely between book illustration and satire, and kept the same patience for both.</p>
   <p>He illustrated Arthur Conan Doyle, Ilf and Petrov, the Strugatsky brothers, and the foreign science fiction published in St. Petersburg by Severo-Zapad. His cycle for the Strugatskys' <i>Monday Begins on Saturday</i> (2006) was a laureate of the 19th Moscow International Book Fair in the Art Book category. Alongside the books he drew caricature, most of it in the 1990s.</p>
   <p>He died on 13 August 2016. He left an archive of about a thousand sheets, which is now being scanned and catalogued in St. Petersburg. This site shows it in English, a few rooms at a time.</p>
+  <nav class="artist-links" aria-label="Quick links">
+    <a href="#holmes">46 sheets in 4 rooms</a>
+    <a href="#films">Short films</a>
+    <a href="#archive">Borey exhibition (30 Dec)</a>
+    <a href="#contact">Originals, prints &amp; licensing</a>
+  </nav>
   </div>
   <figure class="detail"><img src="img/detail-second-stain.jpg" width="1000" height="1340" loading="lazy" alt="Detail of The Second Stain, illustration by Sergei Lemekhov, 2008"><figcaption>Detail. The Second Stain, 2008</figcaption></figure>
 </section>
@@ -249,23 +291,23 @@ dialog.viewer::backdrop{background:#141413}
   </div>
   <ul class="wall portrait">
     <li><a class="sheet" href="img/holmes-bald-headed-man.jpg"><img src="img/holmes-bald-headed-man-sm.jpg" width="645" height="900" loading="lazy" alt="The Story of the Bald-Headed Man, illustration by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">ДОЙ-007</span><span class="t">The Story of the Bald-Headed Man</span><span class="src">The Sign of the Four, chapter 4</span><span class="med">2006. Ink, pen on paper</span></div></li>
+      <div class="label slip"><span class="inv">DOY-007 · ДОЙ-007</span><span class="t">The Story of the Bald-Headed Man</span><span class="src">The Sign of the Four, chapter 4</span><span class="med">2006. Ink, pen on paper</span></div></li>
     <li><a class="sheet" href="img/holmes-pondicherry-lodge.jpg"><img src="img/holmes-pondicherry-lodge-sm.jpg" width="643" height="900" loading="lazy" alt="The Tragedy of Pondicherry Lodge, illustration by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">ДОЙ-013</span><span class="t">The Tragedy of Pondicherry Lodge</span><span class="src">The Sign of the Four, chapter 5</span><span class="med">2006. Ink, pen on paper</span></div></li>
+      <div class="label slip"><span class="inv">DOY-013 · ДОЙ-013</span><span class="t">The Tragedy of Pondicherry Lodge</span><span class="src">The Sign of the Four, chapter 5</span><span class="med">2006. Ink, pen on paper</span></div></li>
     <li><a class="sheet" href="img/holmes-first-report.jpg"><img src="img/holmes-first-report-sm.jpg" width="645" height="900" loading="lazy" alt="First Report of Dr. Watson, illustration by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">ДОЙ-014</span><span class="t">First Report of Dr. Watson</span><span class="src">The Hound of the Baskervilles, chapter 8</span><span class="med">2007. Ink, pen on paper</span></div></li>
+      <div class="label slip"><span class="inv">DOY-014 · ДОЙ-014</span><span class="t">First Report of Dr. Watson</span><span class="src">The Hound of the Baskervilles, chapter 8</span><span class="med">2007. Ink, pen on paper</span></div></li>
     <li><a class="sheet" href="img/holmes-man-on-the-tor.jpg"><img src="img/holmes-man-on-the-tor-sm.jpg" width="646" height="900" loading="lazy" alt="The Man on the Tor, illustration by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">ДОЙ-008</span><span class="t">The Man on the Tor</span><span class="src">The Hound of the Baskervilles, chapter 11</span><span class="med">2007. Ink, pen on paper</span></div></li>
+      <div class="label slip"><span class="inv">DOY-008 · ДОЙ-008</span><span class="t">The Man on the Tor</span><span class="src">The Hound of the Baskervilles, chapter 11</span><span class="med">2007. Ink, pen on paper</span></div></li>
     <li><a class="sheet" href="img/holmes-fixing-the-nets.jpg"><img src="img/holmes-fixing-the-nets-sm.jpg" width="649" height="900" loading="lazy" alt="Fixing the Nets, illustration by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">ДОЙ-002</span><span class="t">Fixing the Nets</span><span class="src">The Hound of the Baskervilles, chapter 13</span><span class="med">2007. Ink, pen on paper</span></div></li>
+      <div class="label slip"><span class="inv">DOY-002 · ДОЙ-002</span><span class="t">Fixing the Nets</span><span class="src">The Hound of the Baskervilles, chapter 13</span><span class="med">2007. Ink, pen on paper</span></div></li>
     <li><a class="sheet" href="img/holmes-priory-school.jpg"><img src="img/holmes-priory-school-sm.jpg" width="647" height="900" loading="lazy" alt="The Priory School, illustration by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">ДОЙ-006</span><span class="t">The Priory School</span><span class="src">The Return of Sherlock Holmes</span><span class="med">2007. Ink, pen on paper</span></div></li>
+      <div class="label slip"><span class="inv">DOY-006 · ДОЙ-006</span><span class="t">The Priory School</span><span class="src">The Return of Sherlock Holmes</span><span class="med">2007. Ink, pen on paper</span></div></li>
     <li><a class="sheet" href="img/holmes-solitary-cyclist.jpg"><img src="img/holmes-solitary-cyclist-sm.jpg" width="645" height="900" loading="lazy" alt="The Solitary Cyclist, illustration by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">ДОЙ-011</span><span class="t">The Solitary Cyclist</span><span class="src">The Return of Sherlock Holmes</span><span class="med">2008. Ink, pen on paper</span></div></li>
+      <div class="label slip"><span class="inv">DOY-011 · ДОЙ-011</span><span class="t">The Solitary Cyclist</span><span class="src">The Return of Sherlock Holmes</span><span class="med">2008. Ink, pen on paper</span></div></li>
     <li><a class="sheet" href="img/holmes-second-stain.jpg"><img src="img/holmes-second-stain-sm.jpg" width="647" height="900" loading="lazy" alt="The Second Stain, illustration by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">ДОЙ-012</span><span class="t">The Second Stain</span><span class="src">The Return of Sherlock Holmes</span><span class="med">2008. Ink, pen on paper</span></div></li>
+      <div class="label slip"><span class="inv">DOY-012 · ДОЙ-012</span><span class="t">The Second Stain</span><span class="src">The Return of Sherlock Holmes</span><span class="med">2008. Ink, pen on paper</span></div></li>
     <li><a class="sheet" href="img/holmes-abbey-grange.jpg"><img src="img/holmes-abbey-grange-sm.jpg" width="646" height="900" loading="lazy" alt="The Abbey Grange, illustration by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">ДОЙ-016</span><span class="t">The Abbey Grange</span><span class="src">The Return of Sherlock Holmes</span><span class="med">2008. Ink, pen on paper</span></div></li>
+      <div class="label slip"><span class="inv">DOY-016 · ДОЙ-016</span><span class="t">The Abbey Grange</span><span class="src">The Return of Sherlock Holmes</span><span class="med">2008. Ink, pen on paper</span></div></li>
   </ul>
 </section>
 
@@ -277,13 +319,13 @@ dialog.viewer::backdrop{background:#141413}
   </div>
   <ul class="wall quartet">
     <li><a class="sheet" href="img/ilf-auction.jpg"><img src="img/ilf-auction-sm.jpg" width="643" height="900" loading="lazy" alt="Auction for the Gambs Chairs, illustration by Sergei Lemekhov to The Twelve Chairs"></a>
-      <div class="label slip"><span class="inv">ИЛФ-001</span><span class="t">Auction for the Gambs Chairs</span><span class="src">Ilf and Petrov, The Twelve Chairs</span><span class="med">2003. Ink, pen on paper, 42 × 29.7 cm</span></div></li>
+      <div class="label slip"><span class="inv">ILF-001 · ИЛФ-001</span><span class="t">Auction for the Gambs Chairs</span><span class="src">Ilf and Petrov, The Twelve Chairs</span><span class="med">2003. Ink, pen on paper, 42 × 29.7 cm</span></div></li>
     <li><a class="sheet" href="img/ilf-ellochka.jpg"><img src="img/ilf-ellochka-sm.jpg" width="637" height="900" loading="lazy" alt="Ellochka the Cannibal. Ho-ho!, illustration by Sergei Lemekhov to The Twelve Chairs"></a>
-      <div class="label slip"><span class="inv">ИЛФ-002</span><span class="t">Ellochka the Cannibal. "Ho-ho!"</span><span class="src">Ilf and Petrov, The Twelve Chairs</span><span class="med">Undated. Ink, pen and watercolour on paper, 42 × 29.7 cm</span></div></li>
+      <div class="label slip"><span class="inv">ILF-002 · ИЛФ-002</span><span class="t">Ellochka the Cannibal. "Ho-ho!"</span><span class="src">Ilf and Petrov, The Twelve Chairs</span><span class="med">Undated. Ink, pen and watercolour on paper, 42 × 29.7 cm</span></div></li>
     <li><a class="sheet" href="img/ilf-naked-engineer.jpg"><img src="img/ilf-naked-engineer-sm.jpg" width="629" height="900" loading="lazy" alt="Conversation with the Naked Engineer, illustration by Sergei Lemekhov to The Twelve Chairs"></a>
-      <div class="label slip"><span class="inv">ИЛФ-003</span><span class="t">Conversation with the Naked Engineer</span><span class="src">Ilf and Petrov, The Twelve Chairs</span><span class="med">2003. Ink, pen on paper, 42 × 29.7 cm</span></div></li>
+      <div class="label slip"><span class="inv">ILF-003 · ИЛФ-003</span><span class="t">Conversation with the Naked Engineer</span><span class="src">Ilf and Petrov, The Twelve Chairs</span><span class="med">2003. Ink, pen on paper, 42 × 29.7 cm</span></div></li>
     <li><a class="sheet" href="img/ilf-key-to-the-flat.jpg"><img src="img/ilf-key-to-the-flat-sm.jpg" width="631" height="900" loading="lazy" alt="The Key to the Flat Where the Money Is Kept, illustration by Sergei Lemekhov to The Twelve Chairs"></a>
-      <div class="label slip"><span class="inv">ИЛФ-004</span><span class="t">The Key to the Flat Where the Money Is Kept</span><span class="src">Ilf and Petrov, The Twelve Chairs</span><span class="med">2003. Ink, pen on paper, 42 × 29.7 cm</span></div></li>
+      <div class="label slip"><span class="inv">ILF-004 · ИЛФ-004</span><span class="t">The Key to the Flat Where the Money Is Kept</span><span class="src">Ilf and Petrov, The Twelve Chairs</span><span class="med">2003. Ink, pen on paper, 42 × 29.7 cm</span></div></li>
   </ul>
 </section>
 
@@ -296,21 +338,21 @@ dialog.viewer::backdrop{background:#141413}
       <p>These seven sheets hang in the second room of Borey Gallery, alongside his <a href="#twelve-chairs">illustrations to Ilf and Petrov</a>.</p>
     </div>
     <figure class="lead-sheet"><a class="sheet" href="img/str-endpaper.jpg"><img src="img/str-endpaper-sm.jpg" width="634" height="900" loading="lazy" alt="Endpaper for Monday Begins on Saturday, by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">СТР-011</span><span class="t">Endpaper</span><span class="src">For the whole book</span><span class="med">2006. Ink, pen and watercolour on paper</span></div></figure>
+      <div class="label slip"><span class="inv">STR-011 · СТР-011</span><span class="t">Endpaper</span><span class="src">For the whole book</span><span class="med">2006. Ink, pen and watercolour on paper</span></div></figure>
   </div>
   <ul class="wall portrait">
     <li><a class="sheet" href="img/str-sofa-1.jpg"><img src="img/str-sofa-1-sm.jpg" width="626" height="900" loading="lazy" alt="The Commotion over the Sofa, chapter 1, illustration by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">СТР-004</span><span class="t">The Commotion over the Sofa</span><span class="src">Story one, chapter 1</span><span class="med">2006. Ink, pen and watercolour on paper</span></div></li>
+      <div class="label slip"><span class="inv">STR-004 · СТР-004</span><span class="t">The Commotion over the Sofa</span><span class="src">Story one, chapter 1</span><span class="med">2006. Ink, pen and watercolour on paper</span></div></li>
     <li><a class="sheet" href="img/str-sofa-2.jpg"><img src="img/str-sofa-2-sm.jpg" width="634" height="900" loading="lazy" alt="The Commotion over the Sofa, chapter 2, illustration by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">СТР-005</span><span class="t">The Commotion over the Sofa</span><span class="src">Story one, chapter 2</span><span class="med">2006. Ink, pen and watercolour on paper</span></div></li>
+      <div class="label slip"><span class="inv">STR-005 · СТР-005</span><span class="t">The Commotion over the Sofa</span><span class="src">Story one, chapter 2</span><span class="med">2006. Ink, pen and watercolour on paper</span></div></li>
     <li><a class="sheet" href="img/str-sofa-5.jpg"><img src="img/str-sofa-5-sm.jpg" width="630" height="900" loading="lazy" alt="The Commotion over the Sofa, chapter 5, illustration by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">СТР-001</span><span class="t">The Commotion over the Sofa</span><span class="src">Story one, chapter 5</span><span class="med">2006. Ink, pen and watercolour on paper</span></div></li>
+      <div class="label slip"><span class="inv">STR-001 · СТР-001</span><span class="t">The Commotion over the Sofa</span><span class="src">Story one, chapter 5</span><span class="med">2006. Ink, pen and watercolour on paper</span></div></li>
     <li><a class="sheet" href="img/str-vanity-2.jpg"><img src="img/str-vanity-2-sm.jpg" width="637" height="900" loading="lazy" alt="Vanity of Vanities, chapter 2, illustration by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">СТР-009</span><span class="t">Vanity of Vanities</span><span class="src">Story two, chapter 2</span><span class="med">2006. Ink, pen and watercolour on paper</span></div></li>
+      <div class="label slip"><span class="inv">STR-009 · СТР-009</span><span class="t">Vanity of Vanities</span><span class="src">Story two, chapter 2</span><span class="med">2006. Ink, pen and watercolour on paper</span></div></li>
     <li><a class="sheet" href="img/str-vanity-4.jpg"><img src="img/str-vanity-4-sm.jpg" width="630" height="900" loading="lazy" alt="Vanity of Vanities, chapter 4, illustration by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">СТР-008</span><span class="t">Vanity of Vanities</span><span class="src">Story two, chapter 4</span><span class="med">2006. Ink, pen and watercolour on paper</span></div></li>
+      <div class="label slip"><span class="inv">STR-008 · СТР-008</span><span class="t">Vanity of Vanities</span><span class="src">Story two, chapter 4</span><span class="med">2006. Ink, pen and watercolour on paper</span></div></li>
     <li><a class="sheet" href="img/str-all-vanity.jpg"><img src="img/str-all-vanity-sm.jpg" width="630" height="900" loading="lazy" alt="All Kinds of Commotion, half-title, illustration by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">СТР-012</span><span class="t">All Kinds of Commotion</span><span class="src">Story three, half-title</span><span class="med">2006. Ink, pen and watercolour on paper</span></div></li>
+      <div class="label slip"><span class="inv">STR-012 · СТР-012</span><span class="t">All Kinds of Commotion</span><span class="src">Story three, half-title</span><span class="med">2006. Ink, pen and watercolour on paper</span></div></li>
   </ul>
 </section>
 
@@ -323,29 +365,29 @@ dialog.viewer::backdrop{background:#141413}
   </div>
   <ul class="cabinet">
     <li><a class="sheet" href="img/szp-isle-of-the-dead.jpg"><img src="img/szp-isle-of-the-dead-sm.jpg" width="627" height="900" loading="lazy" alt="Isle of the Dead, illustration by Sergei Lemekhov to Roger Zelazny"></a>
-      <div class="label slip"><span class="inv">СЗП-007</span><span class="t">Isle of the Dead</span><span class="src">Roger Zelazny. Severo-Zapad</span><span class="med">1993. Ink, pen on paper, 30.5 x 21.5 cm</span></div></li>
+      <div class="label slip"><span class="inv">SZP-007 · СЗП-007</span><span class="t">Isle of the Dead</span><span class="src">Roger Zelazny. Severo-Zapad</span><span class="med">1993. Ink, pen on paper, 30.5 × 21.5 cm</span></div></li>
     <li><a class="sheet" href="img/szp-this-immortal.jpg"><img src="img/szp-this-immortal-sm.jpg" width="620" height="900" loading="lazy" alt="This Immortal, illustration by Sergei Lemekhov to Roger Zelazny"></a>
-      <div class="label slip"><span class="inv">СЗП-006</span><span class="t">This Immortal</span><span class="src">Roger Zelazny, in the collection Isle of the Dead. Severo-Zapad</span><span class="med">1993. Ink, pen on paper, 30.5 x 21.5 cm</span></div></li>
+      <div class="label slip"><span class="inv">SZP-006 · СЗП-006</span><span class="t">This Immortal</span><span class="src">Roger Zelazny, in the collection Isle of the Dead. Severo-Zapad</span><span class="med">1993. Ink, pen on paper, 30.5 × 21.5 cm</span></div></li>
     <li><a class="sheet" href="img/szp-dream-master-1.jpg"><img src="img/szp-dream-master-1-sm.jpg" width="628" height="900" loading="lazy" alt="The Dream Master, illustration by Sergei Lemekhov to Roger Zelazny"></a>
-      <div class="label slip"><span class="inv">СЗП-005</span><span class="t">The Dream Master</span><span class="src">Roger Zelazny, in the collection Isle of the Dead. Severo-Zapad</span><span class="med">1993. Ink, pen on paper, 30.5 x 21.5 cm</span></div></li>
+      <div class="label slip"><span class="inv">SZP-005 · СЗП-005</span><span class="t">The Dream Master</span><span class="src">Roger Zelazny, in the collection Isle of the Dead. Severo-Zapad</span><span class="med">1993. Ink, pen on paper, 30.5 × 21.5 cm</span></div></li>
     <li><a class="sheet" href="img/szp-dream-master-2.jpg"><img src="img/szp-dream-master-2-sm.jpg" width="627" height="900" loading="lazy" alt="The Dream Master, second illustration by Sergei Lemekhov to Roger Zelazny"></a>
-      <div class="label slip"><span class="inv">СЗП-004</span><span class="t">The Dream Master</span><span class="src">Roger Zelazny, in the collection Isle of the Dead. Severo-Zapad</span><span class="med">1993. Ink, pen on paper, 30.5 x 21.5 cm</span></div></li>
+      <div class="label slip"><span class="inv">SZP-004 · СЗП-004</span><span class="t">The Dream Master</span><span class="src">Roger Zelazny, in the collection Isle of the Dead. Severo-Zapad</span><span class="med">1993. Ink, pen on paper, 30.5 × 21.5 cm</span></div></li>
     <li><a class="sheet" href="img/szp-dune.jpg"><img src="img/szp-dune-sm.jpg" width="625" height="900" loading="lazy" alt="A Boy of Fifteen, illustration by Sergei Lemekhov to Dune"></a>
-      <div class="label slip"><span class="inv">СЗП-001</span><span class="t">A Boy of Fifteen</span><span class="src">Frank Herbert, Dune. Severo-Zapad</span><span class="med">1993. Ink, pen on paper, 30.5 x 21.5 cm</span></div></li>
+      <div class="label slip"><span class="inv">SZP-001 · СЗП-001</span><span class="t">A Boy of Fifteen</span><span class="src">Frank Herbert, Dune. Severo-Zapad</span><span class="med">1993. Ink, pen on paper, 30.5 × 21.5 cm</span></div></li>
     <li><a class="sheet" href="img/szp-fafhrd.jpg"><img src="img/szp-fafhrd-sm.jpg" width="900" height="696" loading="lazy" alt="Fafhrd and the Gray Mouser, illustration by Sergei Lemekhov to Fritz Leiber"></a>
-      <div class="label slip"><span class="inv">СЗП-003</span><span class="t">Fafhrd and the Gray Mouser</span><span class="src">Fritz Leiber. Severo-Zapad</span><span class="med">1994. Ink, pen on paper, 20.5 x 24.7 cm</span></div></li>
+      <div class="label slip"><span class="inv">SZP-003 · СЗП-003</span><span class="t">Fafhrd and the Gray Mouser</span><span class="src">Fritz Leiber. Severo-Zapad</span><span class="med">1994. Ink, pen on paper, 20.5 × 24.7 cm</span></div></li>
     <li><a class="sheet" href="img/szp-fafhrd-endpaper.jpg"><img src="img/szp-fafhrd-endpaper-sm.jpg" width="900" height="820" loading="lazy" alt="Endpaper for Fafhrd and the Gray Mouser, by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">СЗП-009</span><span class="t">Fafhrd and the Gray Mouser. Endpaper</span><span class="src">Fritz Leiber. Severo-Zapad</span><span class="med">1994. Ink, pen on paper, 30.6 x 33.6 cm</span></div></li>
+      <div class="label slip"><span class="inv">SZP-009 · СЗП-009</span><span class="t">Fafhrd and the Gray Mouser. Endpaper</span><span class="src">Fritz Leiber. Severo-Zapad</span><span class="med">1994. Ink, pen on paper, 30.6 × 33.6 cm</span></div></li>
     <li><a class="sheet" href="img/szp-valley-endpaper.jpg"><img src="img/szp-valley-endpaper-sm.jpg" width="900" height="763" loading="lazy" alt="Endpaper for The Valley of the Flame, by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">СЗП-008</span><span class="t">The Valley of the Flame. Endpaper</span><span class="src">Henry Kuttner. Severo-Zapad</span><span class="med">1993. Ink, pen on paper, 28.6 x 33.2 cm</span></div></li>
+      <div class="label slip"><span class="inv">SZP-008 · СЗП-008</span><span class="t">The Valley of the Flame. Endpaper</span><span class="src">Henry Kuttner. Severo-Zapad</span><span class="med">1993. Ink, pen on paper, 28.6 × 33.2 cm</span></div></li>
     <li><a class="sheet" href="img/szp-leibowitz-endpaper.jpg"><img src="img/szp-leibowitz-endpaper-sm.jpg" width="900" height="776" loading="lazy" alt="Endpaper for A Canticle for Leibowitz, by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">СЗП-011</span><span class="t">A Canticle for Leibowitz. Endpaper</span><span class="src">Walter M. Miller Jr. Severo-Zapad</span><span class="med">1991. Ink, pen on paper, 30.4 x 35 cm</span></div></li>
+      <div class="label slip"><span class="inv">SZP-011 · СЗП-011</span><span class="t">A Canticle for Leibowitz. Endpaper</span><span class="src">Walter M. Miller Jr. Severo-Zapad</span><span class="med">1991. Ink, pen on paper, 30.4 × 35 cm</span></div></li>
     <li><a class="sheet" href="img/szp-phoenix-endpaper.jpg"><img src="img/szp-phoenix-endpaper-sm.jpg" width="900" height="584" loading="lazy" alt="Endpaper for The Phoenix and the Mirror, by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">СЗП-012</span><span class="t">The Phoenix and the Mirror. Endpaper</span><span class="src">Avram Davidson. Severo-Zapad</span><span class="med">1993. Ink, pen on paper, 23.1 x 35 cm</span></div></li>
+      <div class="label slip"><span class="inv">SZP-012 · СЗП-012</span><span class="t">The Phoenix and the Mirror. Endpaper</span><span class="src">Avram Davidson. Severo-Zapad</span><span class="med">1993. Ink, pen on paper, 23.1 × 35 cm</span></div></li>
     <li><a class="sheet" href="img/szp-ante-mortem-endpaper.jpg"><img src="img/szp-ante-mortem-endpaper-sm.jpg" width="900" height="750" loading="lazy" alt="Endpaper for Ante Mortem, by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">СЗП-010</span><span class="t">Ante Mortem. Endpaper</span><span class="src">Author named on the sheet as Erni Lakman. Severo-Zapad</span><span class="med">Undated. Ink, pen on paper, 30.4 x 36.1 cm</span></div></li>
+      <div class="label slip"><span class="inv">SZP-010 · СЗП-010</span><span class="t">Ante Mortem. Endpaper</span><span class="src">Author named on the sheet as Erni Lakman. Severo-Zapad</span><span class="med">Undated. Ink, pen on paper, 30.4 × 36.1 cm</span></div></li>
     <li><a class="sheet" href="img/szp-wanderer.jpg"><img src="img/szp-wanderer-sm.jpg" width="900" height="728" loading="lazy" alt="The Wanderer, illustration by Sergei Lemekhov to an unidentified book"></a>
-      <div class="label slip"><span class="inv">СЗП-013</span><span class="t">The Wanderer</span><span class="src">Working title. The book is not yet identified</span><span class="med">Undated. Ink, pen on paper, 22.3 x 30.5 cm</span></div></li>
+      <div class="label slip"><span class="inv">SZP-013 · СЗП-013</span><span class="t">The Wanderer</span><span class="src">Working title. The book is not yet identified</span><span class="med">Undated. Ink, pen on paper, 22.3 × 30.5 cm</span></div></li>
   </ul>
 </section>
 
@@ -356,33 +398,33 @@ dialog.viewer::backdrop{background:#141413}
   </div>
   <ul class="wall landscape">
     <li><a class="sheet" href="img/kar-the-bus.jpg"><img src="img/kar-the-bus-sm.jpg" width="900" height="633" loading="lazy" alt="The Bus, caricature by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">КАР-026</span><span class="t">The Bus</span><span class="med">Undated. Ink, pen on paper, 29.8 x 42 cm</span></div></li>
+      <div class="label slip"><span class="inv">KAR-026 · КАР-026</span><span class="t">The Bus</span><span class="med">Undated. Ink, pen on paper, 29.8 × 42 cm</span></div></li>
     <li><a class="sheet" href="img/kar-nuclear-explosion.jpg"><img src="img/kar-nuclear-explosion-sm.jpg" width="900" height="635" loading="lazy" alt="Nuclear Explosion, caricature by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">КАР-022</span><span class="t">Nuclear Explosion</span><span class="med">Undated. Ink, pen on paper, 29.8 x 42 cm</span></div></li>
+      <div class="label slip"><span class="inv">KAR-022 · КАР-022</span><span class="t">Nuclear Explosion</span><span class="med">Undated. Ink, pen on paper, 29.8 × 42 cm</span></div></li>
     <li><a class="sheet" href="img/kar-wine-vodka-beer.jpg"><img src="img/kar-wine-vodka-beer-sm.jpg" width="900" height="624" loading="lazy" alt="Wine, Vodka, Beer, caricature by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">КАР-018</span><span class="t">Wine, Vodka, Beer</span><span class="med">Undated. Ink, pen on paper, 29.8 x 42 cm</span></div></li>
+      <div class="label slip"><span class="inv">KAR-018 · КАР-018</span><span class="t">Wine, Vodka, Beer</span><span class="med">Undated. Ink, pen on paper, 29.8 × 42 cm</span></div></li>
     <li><a class="sheet" href="img/kar-hands-off-the-imf.jpg"><img src="img/kar-hands-off-the-imf-sm.jpg" width="900" height="633" loading="lazy" alt="Hands Off the IMF, caricature by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">КАР-025</span><span class="t">Hands Off the IMF</span><span class="med">Undated. Ink, pen on paper, 29.8 x 42 cm</span></div></li>
+      <div class="label slip"><span class="inv">KAR-025 · КАР-025</span><span class="t">Hands Off the IMF</span><span class="med">Undated. Ink, pen on paper, 29.8 × 42 cm</span></div></li>
     <li><a class="sheet" href="img/kar-not-from-around-here.jpg"><img src="img/kar-not-from-around-here-sm.jpg" width="900" height="613" loading="lazy" alt="We're Not From Around Here, caricature by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">КАР-040</span><span class="t">We're Not From Around Here</span><span class="med">Undated. Ink, pen on paper, 29.8 x 42 cm</span></div></li>
+      <div class="label slip"><span class="inv">KAR-040 · КАР-040</span><span class="t">We're Not From Around Here</span><span class="med">Undated. Ink, pen on paper, 29.8 × 42 cm</span></div></li>
     <li><a class="sheet" href="img/kar-batman.jpg"><img src="img/kar-batman-sm.jpg" width="900" height="619" loading="lazy" alt="Batman, caricature by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">КАР-028</span><span class="t">Batman</span><span class="med">Undated. Ink, pen and watercolour on paper, 29.8 x 42 cm</span></div></li>
+      <div class="label slip"><span class="inv">KAR-028 · КАР-028</span><span class="t">Batman</span><span class="med">Undated. Ink, pen and watercolour on paper, 29.8 × 42 cm</span></div></li>
     <li><a class="sheet" href="img/kar-mad-ballet.jpg"><img src="img/kar-mad-ballet-sm.jpg" width="900" height="629" loading="lazy" alt="Mad Ballet, caricature by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">КАР-019</span><span class="t">Mad Ballet</span><span class="med">Undated. Ink, pen on paper, 29.8 x 42 cm</span></div></li>
+      <div class="label slip"><span class="inv">KAR-019 · КАР-019</span><span class="t">Mad Ballet</span><span class="med">Undated. Ink, pen on paper, 29.8 × 42 cm</span></div></li>
     <li><a class="sheet" href="img/kar-showdown.jpg"><img src="img/kar-showdown-sm.jpg" width="900" height="626" loading="lazy" alt="Showdown, caricature by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">КАР-017</span><span class="t">Showdown</span><span class="med">Undated. Ink, pen on paper, 29.8 x 42 cm</span></div></li>
+      <div class="label slip"><span class="inv">KAR-017 · КАР-017</span><span class="t">Showdown</span><span class="med">Undated. Ink, pen on paper, 29.8 × 42 cm</span></div></li>
     <li><a class="sheet" href="img/kar-bulldozer-exhibition.jpg"><img src="img/kar-bulldozer-exhibition-sm.jpg" width="900" height="630" loading="lazy" alt="The Bulldozer Exhibition, caricature by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">КАР-007</span><span class="t">The Bulldozer Exhibition</span><span class="med">Undated. Ink, pen and watercolour on paper, 29.8 × 43 cm</span></div></li>
+      <div class="label slip"><span class="inv">KAR-007 · КАР-007</span><span class="t">The Bulldozer Exhibition</span><span class="med">Undated. Ink, pen and watercolour on paper, 29.8 × 43 cm</span></div></li>
     <li><a class="sheet" href="img/kar-thunder-stone.jpg"><img src="img/kar-thunder-stone-sm.jpg" width="900" height="605" loading="lazy" alt="The Thunder Stone, caricature by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">КАР-020</span><span class="t">The Thunder Stone</span><span class="med">Undated. Ink, pen on paper, 29.8 × 43.8 cm</span></div></li>
+      <div class="label slip"><span class="inv">KAR-020 · КАР-020</span><span class="t">The Thunder Stone</span><span class="med">Undated. Ink, pen on paper, 29.8 × 43.8 cm</span></div></li>
     <li><a class="sheet" href="img/kar-moon-landing.jpg"><img src="img/kar-moon-landing-sm.jpg" width="900" height="629" loading="lazy" alt="Moon Landing, caricature by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">КАР-015</span><span class="t">Moon Landing</span><span class="med">Undated. Ink, pen and watercolour on paper, 29.8 × 42 cm</span></div></li>
+      <div class="label slip"><span class="inv">KAR-015 · КАР-015</span><span class="t">Moon Landing</span><span class="med">Undated. Ink, pen and watercolour on paper, 29.8 × 42 cm</span></div></li>
     <li><a class="sheet" href="img/kar-radio-liberty.jpg"><img src="img/kar-radio-liberty-sm.jpg" width="900" height="635" loading="lazy" alt="Radio Liberty on the Air, caricature by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">КАР-013</span><span class="t">Radio Liberty on the Air</span><span class="med">Undated. Ink, pen and watercolour on paper, 29.8 × 42 cm</span></div></li>
+      <div class="label slip"><span class="inv">KAR-013 · КАР-013</span><span class="t">Radio Liberty on the Air</span><span class="med">Undated. Ink, pen and watercolour on paper, 29.8 × 42 cm</span></div></li>
     <li><a class="sheet" href="img/kar-boar-square.jpg"><img src="img/kar-boar-square-sm.jpg" width="900" height="639" loading="lazy" alt="Boar Square, caricature by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">КАР-016</span><span class="t">Boar Square</span><span class="med">Undated. Ink, pen on paper, 29.8 × 42 cm</span></div></li>
+      <div class="label slip"><span class="inv">KAR-016 · КАР-016</span><span class="t">Boar Square</span><span class="med">Undated. Ink, pen on paper, 29.8 × 42 cm</span></div></li>
     <li><a class="sheet" href="img/kar-cemetery.jpg"><img src="img/kar-cemetery-sm.jpg" width="900" height="633" loading="lazy" alt="The Cemetery, caricature by Sergei Lemekhov"></a>
-      <div class="label slip"><span class="inv">КАР-029</span><span class="t">The Cemetery</span><span class="med">Undated. Ink, pen and watercolour on paper, 29.8 × 42 cm</span></div></li>
+      <div class="label slip"><span class="inv">KAR-029 · КАР-029</span><span class="t">The Cemetery</span><span class="med">Undated. Ink, pen and watercolour on paper, 29.8 × 42 cm</span></div></li>
   </ul>
 </section>
 
@@ -399,7 +441,7 @@ dialog.viewer::backdrop{background:#141413}
           <span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg></span>
         </button>
       </div>
-      <div class="label slip"><span class="inv">ДОЙ-002</span><span class="t">Fixing the Nets</span><span class="src">The Hound of the Baskervilles</span><a class="yt-link" href="https://www.youtube.com/shorts/2KuR-WsjA90">Watch on YouTube</a></div>
+      <div class="label slip"><span class="inv">DOY-002 · ДОЙ-002</span><span class="t">Fixing the Nets</span><span class="src">The Hound of the Baskervilles</span><a class="yt-link" href="https://www.youtube.com/shorts/2KuR-WsjA90">Watch on YouTube</a></div>
     </li>
     <li>
       <div class="film-frame">
@@ -408,7 +450,7 @@ dialog.viewer::backdrop{background:#141413}
           <span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg></span>
         </button>
       </div>
-      <div class="label slip"><span class="inv">ДОЙ-007</span><span class="t">The Story of the Bald-Headed Man</span><span class="src">The Sign of the Four</span><a class="yt-link" href="https://www.youtube.com/shorts/hVQZXw_Tqnw">Watch on YouTube</a></div>
+      <div class="label slip"><span class="inv">DOY-007 · ДОЙ-007</span><span class="t">The Story of the Bald-Headed Man</span><span class="src">The Sign of the Four</span><a class="yt-link" href="https://www.youtube.com/shorts/hVQZXw_Tqnw">Watch on YouTube</a></div>
     </li>
     <li>
       <div class="film-frame">
@@ -417,7 +459,7 @@ dialog.viewer::backdrop{background:#141413}
           <span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg></span>
         </button>
       </div>
-      <div class="label slip"><span class="inv">ДОЙ-012</span><span class="t">The Second Stain</span><span class="src">The Return of Sherlock Holmes</span><a class="yt-link" href="https://www.youtube.com/shorts/ZchzegdHoNE">Watch on YouTube</a></div>
+      <div class="label slip"><span class="inv">DOY-012 · ДОЙ-012</span><span class="t">The Second Stain</span><span class="src">The Return of Sherlock Holmes</span><a class="yt-link" href="https://www.youtube.com/shorts/ZchzegdHoNE">Watch on YouTube</a></div>
     </li>
     <li>
       <div class="film-frame">
@@ -426,7 +468,7 @@ dialog.viewer::backdrop{background:#141413}
           <span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20"/></svg></span>
         </button>
       </div>
-      <div class="label slip"><span class="inv">ДОЙ-013</span><span class="t">The Tragedy of Pondicherry Lodge</span><span class="src">The Sign of the Four</span><a class="yt-link" href="https://www.youtube.com/shorts/jCa8DuOUz9c">Watch on YouTube</a></div>
+      <div class="label slip"><span class="inv">DOY-013 · ДОЙ-013</span><span class="t">The Tragedy of Pondicherry Lodge</span><span class="src">The Sign of the Four</span><a class="yt-link" href="https://www.youtube.com/shorts/jCa8DuOUz9c">Watch on YouTube</a></div>
     </li>
   </ul>
 </section>
@@ -459,6 +501,34 @@ dialog.viewer::backdrop{background:#141413}
       <h2>Write to the archive</h2>
       <p>Publishers can license the illustrations for new editions, the Sherlock Holmes cycle first of all. Museums and curators can borrow sheets for exhibitions. Collectors can ask about originals.</p>
       <a class="mail" href="mailto:archive@lemekhov.com">archive@lemekhov.com</a>
+      <form class="inq" id="f-form" novalidate>
+        <p class="inq-note">Ask directly or join the waitlist for limited archival prints and the English catalogue.</p>
+        <input type="text" id="f-web" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0" aria-hidden="true">
+        <div class="inq-sheet" id="f-sheet-wrap" hidden>
+          <span>Sheet: <strong id="f-sheet-text"></strong></span>
+          <button type="button" id="f-sheet-clear" aria-label="Remove sheet">×</button>
+          <input type="hidden" id="f-sheet" name="sheet" value="">
+        </div>
+        <label class="inq-field">
+          <span>Topic</span>
+          <select id="f-topic" name="topic">
+            <option value="Prints &amp; English catalogue waitlist">Prints &amp; English catalogue waitlist</option>
+            <option value="Original or licensing inquiry">Original or licensing inquiry</option>
+            <option value="Exhibition or press">Exhibition or press</option>
+            <option value="General inquiry">General inquiry</option>
+          </select>
+        </label>
+        <label class="inq-field">
+          <span>Email</span>
+          <input id="f-email" name="email" type="email" required placeholder="your@email.com" autocomplete="email">
+        </label>
+        <label class="inq-field">
+          <span>Note</span>
+          <textarea id="f-msg" name="message" rows="3" placeholder="Optional for waitlist — or tell us which sheets or edition you have in mind."></textarea>
+        </label>
+        <button type="submit" class="inq-submit" id="f-submit">Send to archive</button>
+        <p class="inq-status" id="f-status" role="status" aria-live="polite"></p>
+      </form>
     </div>
     <dl>
       <dt>Watch</dt><dd><a href="https://www.youtube.com/@sergeilemekhov">youtube.com/@sergeilemekhov</a></dd>
@@ -470,13 +540,20 @@ dialog.viewer::backdrop{background:#141413}
   <div class="foot"><span>All images © the estate of Sergei Lemekhov</span><span>lemekhov.com</span></div>
 </footer>
 
+<nav class="float-nav" id="float-nav" aria-label="Quick navigation">
+  <a href="#">↑ Top</a>
+  <a href="#contact" class="cta">Inquire</a>
+</nav>
+
 <dialog class="viewer" id="viewer" aria-label="Sheet viewer">
   <div class="v-wrap">
-    <div class="v-stage"><img id="v-img" alt=""></div>
+    <div class="v-stage" id="v-stage"><img id="v-img" alt=""></div>
     <div class="v-side">
       <div class="label slip" id="v-label"></div>
-      <p class="hint">Move the pointer over the drawing to look closer.</p>
+      <button type="button" class="v-inquire" id="v-inquire">Inquire about this sheet →</button>
+      <p class="hint">Move the pointer over the drawing to look closer, or use Zoom.</p>
       <div class="v-btns">
+        <button type="button" id="v-zoom">Zoom</button>
         <button type="button" id="v-prev">Previous</button>
         <button type="button" id="v-next">Next</button>
         <button type="button" id="v-close">Close</button>
@@ -490,35 +567,75 @@ dialog.viewer::backdrop{background:#141413}
 (() => {
   const sheets = [...document.querySelectorAll('a.sheet')];
   const dlg = document.getElementById('viewer');
+  const stage = document.getElementById('v-stage');
   const img = document.getElementById('v-img');
   const lab = document.getElementById('v-label');
   const loupe = document.getElementById('loupe');
+  const zoomBtn = document.getElementById('v-zoom');
+  const floatNav = document.getElementById('float-nav');
+
+  function updateFloatNav() {
+    const showNav = window.scrollY > 600 && !dlg.open;
+    floatNav.classList.toggle('visible', showNav);
+  }
+  window.addEventListener('scroll', updateFloatNav, { passive: true });
+  updateFloatNav();
+
+  function setZoom(on) {
+    stage.classList.toggle('zoomed', on);
+    if (zoomBtn) zoomBtn.textContent = on ? 'Fit' : 'Zoom';
+    if (on) loupe.style.display = 'none';
+  }
+
+  let i = 0, opener = null, currentSheetLabel = '';
   if (dlg.showModal) {
-    let i = 0, opener = null;
     const Z = 2.6;
 
     function show(k) {
       i = (k + sheets.length) % sheets.length;
       const a = sheets[i];
-      img.src = a.getAttribute('href');
-      img.alt = a.querySelector('img').alt;
-      lab.innerHTML = a.parentElement.querySelector('.label').innerHTML;
-      loupe.style.backgroundImage = 'url("' + img.src + '")';
+      const src = a.getAttribute('href');
+      const cardLabel = a.parentElement.querySelector('.label');
+      const inv = cardLabel.querySelector('.inv')?.textContent.split('·')[0].trim() || '';
+      const ttl = cardLabel.querySelector('.t')?.textContent.trim() || '';
+      currentSheetLabel = inv && ttl ? `${inv} — ${ttl}` : ttl || inv;
+
+      setZoom(false);
       loupe.style.display = 'none';
+      img.style.opacity = '.2';
+      img.onload = () => { img.style.opacity = '1'; };
+      img.src = src;
+      img.alt = a.querySelector('img').alt;
+      if (img.complete && img.naturalWidth > 0) img.style.opacity = '1';
+      lab.innerHTML = cardLabel.innerHTML;
+      loupe.style.backgroundImage = 'url("' + img.src + '")';
     }
+
     sheets.forEach((a, k) => a.addEventListener('click', e => {
-      e.preventDefault(); opener = a; show(k); dlg.showModal();
+      e.preventDefault(); opener = a; show(k); dlg.showModal(); updateFloatNav();
     }));
+    zoomBtn.onclick = () => setZoom(!stage.classList.contains('zoomed'));
+    img.addEventListener('pointerup', e => {
+      if (e.pointerType !== 'mouse') setZoom(!stage.classList.contains('zoomed'));
+    });
     document.getElementById('v-prev').onclick = () => show(i - 1);
     document.getElementById('v-next').onclick = () => show(i + 1);
     document.getElementById('v-close').onclick = () => dlg.close();
-    dlg.addEventListener('close', () => { loupe.style.display = 'none'; if (opener) opener.focus(); });
+    dlg.addEventListener('close', () => {
+      setZoom(false);
+      loupe.style.display = 'none';
+      updateFloatNav();
+      if (opener) opener.focus();
+    });
     dlg.addEventListener('keydown', e => {
       if (e.key === 'ArrowRight') { e.preventDefault(); show(i + 1); }
       if (e.key === 'ArrowLeft') { e.preventDefault(); show(i - 1); }
     });
     img.addEventListener('pointermove', e => {
-      if (e.pointerType !== 'mouse') return;
+      if (e.pointerType !== 'mouse' || stage.classList.contains('zoomed')) {
+        loupe.style.display = 'none';
+        return;
+      }
       const r = img.getBoundingClientRect(), R = 130;
       const x = e.clientX - r.left, y = e.clientY - r.top;
       if (x < 0 || y < 0 || x > r.width || y > r.height) { loupe.style.display = 'none'; return; }
@@ -543,6 +660,92 @@ dialog.viewer::backdrop{background:#141413}
       ifr.allowFullscreen = true;
       frame.replaceChildren(ifr);
     });
+  });
+
+  // Inquiry form & lightbox bridge
+  const form = document.getElementById('f-form');
+  const topicEl = document.getElementById('f-topic');
+  const emailEl = document.getElementById('f-email');
+  const msgEl = document.getElementById('f-msg');
+  const webEl = document.getElementById('f-web');
+  const sheetInput = document.getElementById('f-sheet');
+  const sheetWrap = document.getElementById('f-sheet-wrap');
+  const sheetText = document.getElementById('f-sheet-text');
+  const sheetClear = document.getElementById('f-sheet-clear');
+  const submitBtn = document.getElementById('f-submit');
+  const statusEl = document.getElementById('f-status');
+
+  function setSelectedSheet(label) {
+    sheetInput.value = label || '';
+    sheetText.textContent = label || '';
+    sheetWrap.hidden = !label;
+  }
+  sheetClear.addEventListener('click', () => setSelectedSheet(''));
+
+  document.getElementById('v-inquire').addEventListener('click', () => {
+    setSelectedSheet(currentSheetLabel);
+    topicEl.value = 'Original or licensing inquiry';
+    statusEl.textContent = '';
+    statusEl.className = 'inq-status';
+    if (dlg.open) dlg.close();
+    form.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    setTimeout(() => emailEl.focus(), 250);
+  });
+
+  function showMailtoFallback(topic, sheet, message, email) {
+    const subj = sheet ? `${topic}: ${sheet}` : topic;
+    const body = `${sheet ? `Sheet: ${sheet}\n` : ''}From: ${email}\n\n${message || 'Please add me to the list.'}`;
+    const href = `mailto:archive@lemekhov.com?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
+    statusEl.className = 'inq-status';
+    statusEl.replaceChildren(document.createTextNode('Direct form delivery is warming up — '));
+    const a = document.createElement('a');
+    a.href = href;
+    a.textContent = 'open this message in your email app →';
+    statusEl.appendChild(a);
+  }
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const email = emailEl.value.trim();
+    const topic = topicEl.value;
+    const sheet = sheetInput.value.trim();
+    const message = msgEl.value.trim();
+    const website = webEl.value;
+
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+      statusEl.className = 'inq-status err';
+      statusEl.textContent = 'Please enter a valid email address.';
+      emailEl.focus();
+      return;
+    }
+
+    submitBtn.disabled = true;
+    statusEl.className = 'inq-status';
+    statusEl.textContent = 'Sending…';
+
+    try {
+      const res = await fetch('/api/inquire', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, topic, sheet, message, website }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.ok) {
+        statusEl.className = 'inq-status';
+        statusEl.textContent = 'Received. We will reply from archive@lemekhov.com.';
+        msgEl.value = '';
+        setSelectedSheet('');
+      } else if (res.status === 400 && data.error) {
+        statusEl.className = 'inq-status err';
+        statusEl.textContent = data.error;
+      } else {
+        showMailtoFallback(topic, sheet, message, email);
+      }
+    } catch {
+      showMailtoFallback(topic, sheet, message, email);
+    } finally {
+      submitBtn.disabled = false;
+    }
   });
 })();
 </script>
