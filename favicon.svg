@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    rect { fill: #1b1b19; }
+    .fg { fill: #f7f4ea; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #f7f4ea; }
+      .fg { fill: #1b1b19; }
+    }
+  </style>
+  <rect width="64" height="64"/>
+  <polygon class="fg" points="17,13 33,13 33,16.5 29,17.5 29,46 43.5,46 45,39 48,39 47.2,51 17,51 17,47.5 21,46.5 21,17.5 17,16.5"/>
+</svg>
